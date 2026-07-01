@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KH Pizza Admin Dashboard</title>
+
+    <!-- Link CSS File -->
+    <link rel="stylesheet" href="../app/assets/style/style.css">
+
+    <!-- Link BS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <!-- Link BS CSS -->
+
+    <!-- Linked icon Boostrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+     <!-- Linked icon Boostrap -->
+
+     <!-- Link jQuery -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+     <!-- Link jQuery -->
+
+     <!-- <style>
+        .front-Rubik {
+            font-family: 'Rubik', sans-serif;
+        }
+        
+        .hoverbg:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 5px;
+        }
+        
+        .hovertext:hover {
+            color: #ffc107 !important;
+        }
+        
+        .sticky-sidebar {
+            position: sticky;
+            top: 0;
+            height: 100vh;
+        }
+        
+        .overflow-320 {
+            max-height: 320px;
+            overflow-y: auto;
+        }
+        
+        .overflow-220 {
+            max-height: 220px;
+            overflow-y: auto;
+        }
+        
+        .object-fit-cover {
+            object-fit: cover;
+        }
+     </style> -->
+</head>
+
+<body class="front-Rubik">
+
+    <!-- Desktop View -->
+    <div class="container-fluid p-0 d-none d-lg-flex">
+        <!-- Sidebar -->
+        <aside class="col-2 bg-success sticky-sidebar">  
+           <!-- Logo -->
+            <div class="w-100 text-center py-2 border-bottom border-success-subtle">
+                <img class="w-25" src="../assets/image/pizza.png" alt="Pizza Logo">
+                <h1 class="text-light mb-0 fs-4">KH<span class="text-warning"><sup>Pizza🍕</sup></span></h1>
+                <p class="text-light">Let taste with me!</p>
+            </div>
+            <!-- Logo -->
+
+            <!-- Menu -->
+             <ul class="list-unstyled mt-4 px-2">
+                <li>
+                    <a href="#" class="text-decoration-none text-light">
+                        <div class="ps-3 py-2 fs-5 hoverbg hovertext">
+                            <i class="bi bi-house-door-fill"></i>
+                            Home
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="text-decoration-none text-light">
+                        <div class="ps-3 py-2 fs-5 hoverbg hovertext">
+                            <i class="bi bi-bookmark-plus-fill"></i>
+                           Category
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="text-decoration-none text-light">
+                        <div class="ps-3 py-2 fs-5 hoverbg hovertext">
+                            <i class="bi bi-fork-knife"></i>
+                            Items
+                        </div>
+                    </a>
+                </li>
+             </ul>
+
+             <div class="px-2 position-absolute bottom-0 w-100 mb-2">
+                <button class="btn btn-danger w-100">
+                    <i class="bi bi-box-arrow-right"></i>
+                    Logout
+                </button>
+             </div>
+            <!-- Menu -->
+        </aside>
+
+        <!-- Main Content -->
+    <main class="col-10 p-0">
+            <header class="d-flex justify-content-between align-items-center bg-light p-3 border-bottom border-success-subtle">
+                <p class="m-0 mb-0">Our Pizza is very delicious!😋</p>
+                <p class="m-0 mb-0 text-secondary"><i class="bi bi-person-fill fs-4"></i> miss.May</p>
+            </header>
+            
+            <!-- home -->
+            <section>
+                <h1 class="text-success fs-2 ps-4 pt-3">Welcome to KH <sup class="text-warning">Pizza🍕</sup></h1>
+                <p class="text-secondary ps-4">You can order your favorite pizza online! We can't wait to serve you.</p>
+                
+                <div class="row m-0 p-0 ps-3 pe-2">
+                    <!-- Stats Cards -->
+                    <div class="col-xxl-3 col-lg-6 ps-0 pe-2 mb-3">
+                        <div class="border px-4 py-2 d-flex align-items-center h-100">
+                            <div style="font-size: 58px;" class="text-success m-0 border-end border-3 pe-3 border-secondary-subtle">
+                                <i class="bi bi-person-fill-up"></i>
+                            </div>
+                            <div class="ms-3">
+                                <p class="m-0 text-secondary">Total order / month</p>
+                                <h2 class="m-0">450</h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xxl-3 col-lg-6 ps-0 pe-2 mb-3">
+                        <div class="border px-4 py-2 d-flex align-items-center h-100">
+                            <div style="font-size: 58px;" class="text-success m-0 border-end border-3 pe-3 border-secondary-subtle">
+                                <i class="bi bi-fork-knife"></i>
+                            </div>
+                            <div class="ms-3">
+                                <p class="m-0 text-secondary">Total Items</p>
+                                <h2 class="m-0">450</h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xxl-3 col-lg-6 ps-0 pe-2 mb-3">
+                        <div class="border px-4 py-2 d-flex align-items-center h-100">
+                            <div style="font-size: 58px;" class="text-success m-0 border-end border-3 pe-3 border-secondary-subtle">
+                                <i class="bi bi-people-fill"></i>
+                            </div>
+                            <div class="ms-3">
+                                <p class="m-0 text-secondary">Total Customers</p>
+                                <h2 class="m-0">12</h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xxl-3 col-lg-6 ps-0 pe-2 mb-3">
+                        <div class="border px-4 py-2 d-flex align-items-center h-100">
+                            <div style="font-size: 58px;" class="text-success m-0 border-end border-3 pe-3 border-secondary-subtle">
+                                <i class="bi bi-person-fill-gear"></i>
+                            </div>
+                            <div class="ms-3">
+                                <p class="m-0 text-secondary">Total User</p>
+                                <h2 class="m-0">12</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order content -->
+                <div class="py-3 pe-2 ps-3">
+                    <div class="row m-0 p-0">
+                        <div class="col-lg-7 py-3 px-0 pe-3">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="m-0">Order Now⬇️</h4>
+                                <form action="" class="col-md-5 col-7 d-flex border rounded-3">
+                                    <input type="text" class="form-control shadow-none border-0" placeholder="Search items...">
+                                    <button class="btn border-0 bg-transparent">
+                                        <i class="bi bi-search"></i>
+                                    </button>
+                                </form>
+                            </div>
+                            
+                            <div class="overflow-320">
+                                <table class="table table-striped border">
+                                    <thead class="sticky-top bg-light">
+                                        <tr>
+                                            <th class="bg-success text-light col-2 text-center">No <sup>o</sup></th>
+                                            <th class="bg-success text-light">Items</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="align-middle">
+                                            <td class="text-center">1</td>
+                                            <td>
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <div class="d-flex align-items-center">
+                                                        <img src="https://ooni.com/cdn/shop/articles/20220211142347-margherita-9920_ba86be55-674e-4f35-8094-2067ab41a671.jpg?crop=center&height=800&v=1737104576&width=800" alt="" class="rounded-3" style="width: 50px; height: 50px; object-fit: cover;">
+                                                        <h5 class="m-0 ms-2">Margherita Pizza</h5>
+                                                    </div>
+                                                    <div>
+                                                        <button class="btn btn-success btn-sm">+ Add to Cart</button>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr class="align-middle">
+                                            <td class="text-center">2</td>
+                                            <td>
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <div class="d-flex align-items-center">
+                                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8SVqqLw4FNW7vmIQ9R-0RezEtibgqhsrstuEC0kU9oPgWEBXMIfux8G05d7unc_YQlp8&usqp=CAU" alt="" class="rounded-3" style="width: 50px; height: 50px; object-fit: cover;">
+                                                        <h5 class="m-0 ms-2">Pepperoni Pizza</h5>
+                                                    </div>
+                                                    <div>
+                                                        <button class="btn btn-success btn-sm">+ Add to Cart</button>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+
+                                        <tr class="align-middle">
+                                            <td class="text-center">3</td>
+                                            <td>
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <div class="d-flex align-items-center">
+                                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI4d_nSD1RPo7AOl6YoQyEs4_Id-eB4aZ_1Q&s" alt="" class="rounded-3" style="width: 50px; height: 50px; object-fit: cover;">
+                                                        <h5 class="m-0 ms-2">Hawaiian Pizza</h5>
+                                                    </div>
+                                                    <div>
+                                                        <button class="btn btn-success btn-sm">+ Add to Cart</button>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>               
+                        </div>
+
+                        <!-- Cart Order -->
+                        <div class="col-lg-5 py-3">
+                            <div class="border rounded-3 p-3 h-100">
+                                <div class="text-center mb-3">
+                                    <h3 class="text-decoration-underline m-0">Cart Order</h3>
+                                </div>
+                               
+                                <div class="overflow-220 mb-3">
+                                    <table class="table">
+                                        <thead class="sticky-top bg-light">
+                                            <tr>
+                                                <th class="text-secondary">N<sup>o</sup></th>
+                                                <th class="text-secondary">Item</th>
+                                                <th class="text-secondary">Size</th>
+                                                <th class="text-info">Qty</th>
+                                                <th class="text-secondary">SubTotal</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="align-middle">
+                                                <td>1</td>
+                                                <td>Margherita</td>
+                                                <td class="col-3">
+                                                    <select class="form-select form-select-sm shadow-none border">
+                                                        <option value="1">Small</option>
+                                                        <option value="2">Medium</option>
+                                                        <option value="3">Large</option>
+                                                    </select>
+                                                </td>
+                                                <td class="col-2">
+                                                    <input min="1" type="number" value="1" class="form-control form-control-sm shadow-none border " style="width: 80px;"">
+                                                </td>
+                                                <td>$1.50</td>
+                                            </tr>
+
+                                            <tr class="align-middle">
+                                                <td>2</td>
+                                                <td>Pepperoni</td>
+                                                <td class="col-3">
+                                                    <select class="form-select form-select-sm shadow-none border">
+                                                        <option value="1">Small</option>
+                                                        <option value="2">Medium</option>
+                                                        <option value="3">Large</option>
+                                                    </select>
+                                                </td>
+                                                <td class="col-2">
+                                                    <input min="1" type="number" value="1" class="form-control form-control-sm shadow-none border">
+                                                </td>
+                                                <td>$2.00</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <div class="text-secondary">
+                                        <p class="m-0 fs-5">Tax: 5%</p>
+                                        <p class="m-0 fs-5">Total: <span class="fw-bold">$3.68</span></p>
+                                    </div>
+                                    <button class="btn btn-success">Process Order</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Size -->
+            <section class="border-top ps-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h2 class="m-0 mt-3">Size Overview</h2>
+                        <p class="text-secondary">You can create your own category now</p>
+                    </div>
+                    <div>
+                        <button class="btn btn-outline-success me-4" data-bs-toggle="modal" data-bs-target="#modalsize">
+                            Add Size +
+                        </button>
+                    </div>
+                </div>
+              
+
+                <div class="border rounded-3 overflow-hidden">
+                    <table class="table table-striped m-0">
+                        <thead>
+                            <tr>
+                                <th class="text-secondary">#ID</th>
+                                <th class="text-secondary">Size</th>
+                                <th class="text-secondary">Price</th>
+                                <th class="text-secondary">Create at</th>
+                                <th class="text-secondary text-center">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="align-middle">
+                                <td>1</td>
+                                <td><strong>Small</strong></td>
+                                <td><strong>$1.00</strong></td>
+                                <td>
+                                    <span class="bg-secondary-subtle text-secondary px-2 py-1 rounded-3">2025-07-31</span>
+                                </td>
+                                <td class="text-center">
+                                    <button class="btn btn-warning btn-sm me-1" data-bs-toggle="modal" data-bs-target="#modaleditsize">
+                                        <i class="bi bi-vector-pen text-light"></i> Update
+                                    </button>
+                                    <button class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#modaldeletesize">
+                                        <i class="bi bi-trash3-fill"></i> Delete
+                                    </button>
+                                </td>
+                            </tr>
+                            
+                            <tr class="align-middle">
+                                <td>2</td>
+                                <td><strong>Medium</strong></td>
+                                <td><strong>$1.50</strong></td>
+                                <td>
+                                    <span class="bg-secondary-subtle text-secondary px-2 py-1 rounded-3">2025-07-31</span>
+                                </td>
+                                <td class="text-center">
+                                    <button class="btn btn-warning btn-sm me-1" data-bs-toggle="modal" data-bs-target="#modaleditsize">
+                                        <i class="bi bi-vector-pen text-light"></i> Update
+                                    </button>
+                                    <button class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#modaldeletesize">
+                                        <i class="bi bi-trash3-fill"></i> Delete
+                                    </button>
+                                </td>
+                            </tr>
+                            
+                            <tr class="align-middle">
+                                <td>3</td>
+                                <td><strong>Large</strong></td>
+                                <td><strong>$2.00</strong></td>
+                                <td>
+                                    <span class="bg-secondary-subtle text-secondary px-2 py-1 rounded-3">2025-07-31</span>
+                                </td>
+                                <td class="text-center">
+                                    <button class="btn btn-warning btn-sm me-1" data-bs-toggle="modal" data-bs-target="#modaleditsize">
+                                        <i class="bi bi-vector-pen text-light"></i> Update
+                                    </button>
+                                    <button class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#modaldeletesize">
+                                        <i class="bi bi-trash3-fill"></i> Delete
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Modal add Size -->
+                    <div class="modal fade" id="modalsize">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5">Add Size</h1>
+                                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <form action="">
+                                        <div class="row mb-3">
+                                            <div class="col-md-6 mb-3 mb-md-0">
+                                                <label for="size" class="form-label">Size</label>
+                                                <input class="form-control shadow-none border" type="text" placeholder="Enter size" name="size" id="size" required>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label for="price" class="form-label">Price</label>
+                                                <input class="form-control shadow-none border" type="text" placeholder="Enter Price" name="price" id="price" required>
+                                            </div>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                            <button type="submit" class="btn btn-success">Add Size+</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Modal edit Size -->
+                    <div class="modal fade" id="modaleditsize">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5">Edit Size</h1>
+                                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <form action="">
+                                        <div class="row mb-3">
+                                            <div class="col-md-6 mb-3 mb-md-0">
+                                                <label for="editsize" class="form-label">Size</label>
+                                                <input class="form-control shadow-none border" type="text" value="Small" name="editsize" id="editsize" required>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label for="editprice" class="form-label">Price</label>
+                                                <input class="form-control shadow-none border" type="text" value="$1.00" name="editprice" id="editprice" required>
+                                            </div>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                            <button type="submit" class="btn btn-warning">Update</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Modal Delete size -->
+                    <div class="modal fade" id="modaldeletesize">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5">Delete Size</h1>
+                                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <p class="fs-5 text-center">Are you sure you want to <span class="text-danger">delete</span> this size? 🤔</p>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                        <button type="button" class="btn btn-danger">Delete Size</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Items -->
+            <section class="border-top mt-4 ps-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="ps-1">
+                        <h2 class="m-0 mt-3 text-success">Item Overview</h2>
+                        <p class="text-secondary">📲 You can create your own category now 📠</p>
+                    </div>
+                    <div>
+                        <button class="btn btn-outline-success me-4" data-bs-toggle="modal" data-bs-target="#modalitem">
+                            Add Item + 
+                        </button>
+                    </div>
+                </div>
+               
+                <!-- Table -->
+                <div class="border rounded-3 overflow-hidden">
+                    <table class="table table-striped m-0">
+                        <thead>
+                            <tr>
+                                <th class="text-secondary">#ID</th>
+                                <th class="text-secondary">Image</th>
+                                <th class="text-secondary">Name</th>
+                                <th class="text-secondary">User_id</th>
+                                <th class="text-secondary">Create at</th>
+                                <th class="text-secondary text-center">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="align-middle">
+                                <td>1</td>
+                              
+                                <!-- image -->
+                                <td>
+                                    <div style="width: 40px; height: 40px;" class="overflow-hidden bg-success rounded-3">
+                                        <img src="https://i.pinimg.com/736x/5f/95/c8/5f95c8729ef3eb9bf46aedd0bc5ee3a0.jpg" alt="Pizza Dong" class="w-100 h-100 object-fit-cover">
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="text-success">Pizza Dong</span>
+                                </td>
+                                <td>
+                                    <span class="text-secondary">Add BY: <span class="text-dark">Mr. JM</span></span>
+                                </td>
+                                <td>
+                                    <span class="bg-secondary-subtle text-secondary px-2 py-1 rounded-3">2025-07-31</span>
+                                </td>
+                                <td class="text-center">
+                                    <button class="btn btn-warning btn-sm me-1" data-bs-toggle="modal" data-bs-target="#modalupitem">
+                                        <i class="bi bi-vector-pen"></i> Update
+                                    </button>
+                                    <button class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#modaldeleteitem">
+                                        <i class="bi bi-trash3-fill"></i> Delete
+                                    </button>
+                                </td>
+                            </tr>
+               
+                            <tr class="align-middle">
+                                <td>4</td>
+                                <!-- image -->
+                                <td>
+                                    <div style="width: 40px; height: 40px;" class="overflow-hidden bg-success rounded-3">
+                                        <img src="https://i.pinimg.com/1200x/ed/82/d9/ed82d9ea7009def37626d6ac266df7c9.jpg" alt="Pizza Sne" class="w-100 h-100 object-fit-cover">
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="text-success">Pizza Sne</span>
+                                </td>
+                                <td>
+                                    <span class="text-secondary">Add BY: <span class="text-dark">Mr. JK</span></span>
+                                </td>
+                                <td>
+                                    <span class="bg-secondary-subtle text-secondary px-2 py-1 rounded-3">2025-07-31</span>
+                                </td>
+                                <td class="text-center">
+                                    <button class="btn btn-warning btn-sm me-1" data-bs-toggle="modal" data-bs-target="#modalupitem">
+                                        <i class="bi bi-vector-pen"></i> Update
+                                    </button>
+                                    <button class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#modaldeleteitem">
+                                        <i class="bi bi-trash3-fill"></i> Delete
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Modal add Item -->
+                    <div class="modal fade" id="modalitem">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5">Add Item</h1>
+                                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <form action="">
+                                        <div class="mb-3">
+                                            <label for="itemimage" class="form-label">Image</label>
+                                            <div id="previewimage" class="w-100 bg-secondary-subtle overflow-hidden d-flex justify-content-center align-items-center mb-2" style="height: 200px;">
+                                                <span class="text-muted">Image preview</span>
+                                            </div>
+                                            <input required type="file" id="itemimage" name="itemimage" class="form-control shadow-none border" accept="image/*">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="itemname" class="form-label">Item name</label>
+                                            <input class="form-control shadow-none border" type="text" placeholder="Enter Name" name="itemname" id="itemname" required>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                            <button type="submit" class="btn btn-success">Add Item +</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Modal Update Item -->
+                    <div class="modal fade" id="modalupitem">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5">Update Item</h1>
+                                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <form action="">
+                                        <div class="mb-3">
+                                            <label for="updateimage" class="form-label">Image</label>
+                                            <div id="updatepreview" class="w-100 bg-secondary-subtle overflow-hidden mb-2" style="height: 200px;">
+                                                <img src="../app/assets/image/placeholder.png" alt="Current image" style="height: 100%; width: 100%; object-fit: cover;">
+                                            </div>
+                                            <input type="file" id="updateimage" name="updateimage" class="form-control shadow-none border" accept="image/*">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="updatename" class="form-label">Item name</label>
+                                            <input class="form-control shadow-none border" type="text" value="Pizza Dong" name="updatename" id="updatename" required>
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                            <button type="submit" class="btn btn-success">Update Item</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Modal Delete Item -->
+                    <div class="modal fade" id="modaldeleteitem">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5">Delete Item</h1>
+                                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <p class="text-center fs-5">Are you sure you want to <span class="text-danger">delete</span> this item? 🤔</p>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                        <button type="button" class="btn btn-danger">
+                                            <i class="bi bi-trash3-fill"></i> Delete
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            
+    </main>
+ </div> 
+    
+    
+    
+    
+    <!-- Mobile View -->
+    <div class="container d-lg-none d-flex flex-column justify-content-center align-items-center" style="height: 100vh;">
+        <div class="text-center">
+            <h2 class="text-danger">This page doesn't support on phone! 😒</h2>
+            <p>Let open on Ur Laptop!😘</p>
+        </div>
+        <img src="../assets/image/Not found.gif" alt="Not supported on mobile" class="w-100 mb-3">
+    </div>
+
+    
+    <script src="../assets/js/preview.js"></script>
+   
+</body>
+</html>
